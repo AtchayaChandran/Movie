@@ -1,12 +1,31 @@
-# React + Vite
+# 🎬 Movie App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern **React** movie application that allows users to **search**, **filter by genre**, and **add movies to a watchlist** 
+using the TMDB API. Built with **Tailwind CSS** for a clean, responsive UI and **React Context API** for state management.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🔥 Features
 
-## Expanding the ESLint configuration
+- Browse **popular movies** with pagination
+- **Search movies** dynamically by title
+- **Filter movies by genre** using TMDB API
+- **Add/remove movies** from a watchlist
+- **Responsive design** for mobile and desktop
+- Smooth **hover effects** and animations
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🛠️ Tech Stack
+
+- **React**  
+- **React Router v6**  
+- **Tailwind CSS**  
+- **React Context API**  
+- **TMDB API**  
+
+---
+
+## 🚀 Live Demo
+
+[View the live project here](https://movie-ten-lilac.vercel.app/home)
