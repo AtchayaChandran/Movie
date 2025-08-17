@@ -22,3 +22,4 @@ const GenreFilter = ({genreList, setSelectedGenre}) => {
 }
 
 export default GenreFilter
+
