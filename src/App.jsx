@@ -11,7 +11,7 @@ import {
 
 import Navbar from "./pages/Navbar";
 import Home from "./pages/Home";
-import WatchList from "./pages/Watchlist";
+import WatchList from "./pages/WatchList";
 import { WatchListProvider } from "./context/WatchListContext";
 
 function App() {

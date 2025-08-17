@@ -7,7 +7,7 @@ const Navbar = () => {
   return (
     <nav className='flex justify-between text-center bg-black p-4 text-white fixed w-full top-0 z-20'>
     <Link to="/home" className='text-xl font-bold'> Movie App</Link>
-    <Link to="/watchlist" className='text-xl'>Watchlist({watchlist.length})</Link>
+    <Link to="/watchList" className='text-xl'>Watchlist({watchlist.length})</Link>
     </nav>
   )
 }
